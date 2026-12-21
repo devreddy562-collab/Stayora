@@ -15,18 +15,17 @@ This project is currently under active development as part of my full-stack web 
 
 ## Screenshots
 
-### Home Page
-![Home Page](screenshots/home.png)
+### 1. Stayora Home Page
+![Stayora Home Page](<Screenshot 2026-12-21 203426.png>)
 
-### Listing Details
-![Listing Details](screenshots/listing.png)
+### 2. Accommodation Listing
+![Accommodation Listing](<Screenshot 2026-12-21 203447.png>)
 
-### Create Listing
-![Create Listing](screenshots/create.png)
+### 3. Listing Details
+![Listing Details](<Screenshot 2026-12-21 203504.png>)
 
-### Edit Listing
-![Edit Listing](screenshots/edit.png)
-
+### 4. Additional View
+![Stayora Additional View](<Screenshot 2026-12-21 203521.png>)
 ## Technologies Used
 
 - **Frontend:** HTML, CSS, Bootstrap, EJS
