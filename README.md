@@ -13,6 +13,20 @@ This project is currently under active development as part of my full-stack web 
 - MongoDB database integration
 - Responsive user interface
 
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Listing Details
+![Listing Details](screenshots/listing.png)
+
+### Create Listing
+![Create Listing](screenshots/create.png)
+
+### Edit Listing
+![Edit Listing](screenshots/edit.png)
+
 ## Technologies Used
 
 - **Frontend:** HTML, CSS, Bootstrap, EJS
